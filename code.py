@@ -65,3 +65,9 @@ f = open("file2.txt")
 f.close()
 os.remove("file2.txt")
 '''
+'''
+12, LENGTH FUN
+f = open("file1.txt","r")
+p = len(f.read())
+print(p)
+'''
